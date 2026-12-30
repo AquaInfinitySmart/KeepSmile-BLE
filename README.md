@@ -6,21 +6,25 @@ Controls ALL 16 devices found in the KeepSmile app and integrates with HA.
 
 ## Acknowledgments
 
-KS04 - Confirmed with real hardware (legacy)
+
+
+
+KS01 - To do (Decode captured packets)
+KS02 - To do (Capture packets)
 KS03 - Captured with emulated light + published notes
+KS03? - To do (Capture packets)
+KS04 - Confirmed with real hardware (legacy)
+KS05 - To do (Capture packets)
+KS08 - To do (Capture packets)
+KS09 - To do (Capture packets)
+KS10 - To do (Capture packets)
+KS11 - To do (Capture packets)
+KS12 - To do (Capture packets)
 KS13 - Captured with emulated light
-KS01 - To do
-KS02 - To do
-KS03? - To do
-KS08 - To do
-KS09 - To do
-KS10 - To do
-KS11 - To do
-KS12 - To do
-KS14 - To do
-KS15 - To do
-KS16 - To do
-KS17 - To do
+KS14 - To do (Capture packets)
+KS15 - To do (Capture packets)
+KS16 - To do (Capture packets)
+KS17 - To do (Capture packets)
 
 ## Note to self
 
