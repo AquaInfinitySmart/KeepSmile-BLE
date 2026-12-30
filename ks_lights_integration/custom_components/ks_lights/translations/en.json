@@ -1,4 +1,0 @@
-{"config": {"flow_title": "{name}",
-  "step": {"user": {"title": "KS light", "data": {"address": "Device"}}},
-  "abort": {"already_configured": "Already set up", "no_devices_found": "No KS lights found",
-            "not_supported": "Model not supported"}}}
