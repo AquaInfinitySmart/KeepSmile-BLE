@@ -19,8 +19,8 @@
 | KS11 | Ceiling light (RGB+CW) | AE00 / AE01 | Captured (fake) |
 | KS12 | Swimming light | AE00 / AE01 | Captured (fake) |
 | KS13 | Bulb (CCT) | AE00 / AE01 | Captured (fake) |
-| KS14~ | Colorful LED strip | AFD0 / AFD1 | Failed: connects, no writes |
-| KS15~ | Corner lamp | AFD0 / AFD1 | Failed: does not pair |
+| KS14~ | Colorful LED strip | AFD0 / AFD1 | Failed: connects, no writes // Inferred on HA Integration |
+| KS15~ | Corner lamp | AFD0 / AFD1 | Failed: does not pair // Inferred on HA Integration |
 | KS16 | Tunable LED strip | AE00 / AE01 | Captured (fake) |
 | KS17 | Outdoor Lights | AE00 / AE01 | Captured (fake) |
 
