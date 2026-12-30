@@ -10,6 +10,7 @@ Controls ALL 16 devices found in the KeepSmile app and integrates with HA.
 
 
 KS01 - To do (Decode captured packets)
+
 KS02 - To do (Capture packets)
 KS03 - Captured with emulated light + published notes
 KS03? - To do (Capture packets)
